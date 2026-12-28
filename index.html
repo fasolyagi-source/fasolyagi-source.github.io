@@ -1,73 +1,111 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fasolyagi - Official Developer Website</title>
-<style>
-body {
-font-family: Arial, sans-serif;
-background-color: #f4f6f9;
-color: #333;
-margin: 0;
-padding: 0;
-display: flex;
-justify-content: center;
-align-items: center;
-min-height: 100vh;
-}
-.container {
-background-color: #ffffff;
-padding: 40px;
-border-radius: 12px;
-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-max-width: 600px;
-width: 90%;
-text-align: center;
-}
-h1 {
-color: #1a73e8;
-margin-bottom: 10px;
-}
-p {
-line-height: 1.6;
-color: #555;
-margin-bottom: 20px;
-}
-.contact-box {
-background-color: #f8f9fa;
-padding: 15px;
-border-radius: 8px;
-margin-top: 20px;
-border: 1px solid #e0e0e0;
-}
-a {
-color: #1a73e8;
-text-decoration: none;
-font-weight: bold;
-}
-footer {
-margin-top: 30px;
-font-size: 12px;
-color: #888;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فاسولياجي - الموقع الرسمي للمطور</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+        .container {
+            background-color: #ffffff;
+            max-width: 600px;
+            width: 100%;
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+        h1 {
+            color: #1a73e8;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        p.bio {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 30px;
+        }
+        .contact-box {
+            background-color: #f8f9fa;
+            border: 1px solid #e0e4e8;
+            border-radius: 12px;
+            padding: 25px 20px;
+            margin-bottom: 25px;
+        }
+        .contact-box h2 {
+            font-size: 20px;
+            color: #222;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        .contact-box p {
+            font-size: 15px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .email-link {
+            color: #1a73e8;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            direction: ltr;
+            display: inline-block;
+        }
+        .privacy-btn {
+            display: inline-block;
+            background-color: #1a73e8;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            transition: background-color 0.2s;
+        }
+        .privacy-btn:hover {
+            background-color: #1557b0;
+        }
+        .footer {
+            font-size: 13px;
+            color: #888;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+    </style>
 </head>
 <body>
 
 <div class="container">
-<h1>Fasolyagi</h1>
-<p>Welcome to the official developer website of <strong>Fasolyagi</strong>. We specialize in developing innovative mobile applications, security solutions, and smart digital tools designed to enhance user productivity and safety.</p>
+    <h1>فاسولياجي</h1>
+    
+    <p class="bio">
+        مرحباً بكم في الموقع الرسمي لمطوري <bdi>Fasolyagi</bdi>. نحن متخصصون في تطوير تطبيقات جوال مبتكرة، وحلول أمنية، وأدوات رقمية ذكية مصممة لتعزيز إنتاجية المستخدم وسلامته.
+    </p>
 
-<div class="contact-box">
-<h3>Contact & Support</h3>
-<p>For inquiries, technical support, or business communications, please reach out to us at:</p>
-<p><a href="mailto:fasolyagi@gmail.com">fasolyagi@gmail.com</a></p>
-</div>
+    <div class="contact-box">
+        <h2>الاتصال والدعم</h2>
+        <p>للاستفسارات أو الدعم الفني أو الاتصالات التجارية، يرجى التواصل معنا على:</p>
+        <a href="mailto:fasolyagi@gmail.com" class="email-link">fasolyagi@gmail.com</a>
+    </div>
 
-<footer>
-<p>© 2026 Fasolyagi. All Rights Reserved.</p>
-</footer>
+    <a href="privacy.html" class="privacy-btn">سياسة الخصوصية</a>
+
+    <div class="footer">
+        جميع الحقوق محفوظة &copy; 2026 فاسولياجي.
+    </div>
 </div>
 
 </body>
